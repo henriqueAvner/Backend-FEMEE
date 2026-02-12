@@ -1,0 +1,11 @@
+namespace FEMEE_BACKEND.Models.Enums
+{
+    public enum CategoriaJogo
+    {
+        LeagueOfLegends = 1,
+
+        CounterStrike = 2,
+
+        EaFC = 3
+    }
+}

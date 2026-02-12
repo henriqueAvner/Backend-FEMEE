@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee site\\new-backend\\backed-femee\\femee-backend\\femee-backend\\models\\entities\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\models\\entities\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee site\\new-backend\\backed-femee\\femee-backend\\femee-backend\\models\\entities\\noticia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\models\\entities\\noticia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee site\\new-backend\\backed-femee\\femee-backend\\femee-backend\\models\\entities\\jogador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\models\\entities\\jogador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee site\\new-backend\\backed-femee\\femee-backend\\femee-backend\\models\\entities\\conquista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\models\\entities\\conquista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee site\\new-backend\\backed-femee\\femee-backend\\femee-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee site\\new-backend\\backed-femee\\femee-backend\\femee-backend\\models\\enums\\tipousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\models\\enums\\tipousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Jogador.cs",
+              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Models\\Entities\\Jogador.cs",
+              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Models\\Entities\\Jogador.cs",
+              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Models\\Entities\\Jogador.cs",
+              "RelativeToolTip": "FEMEE-BACKEND\\Models\\Entities\\Jogador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T22:17:43.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Conquista.cs",
+              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Models\\Entities\\Conquista.cs",
+              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Models\\Entities\\Conquista.cs",
+              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Models\\Entities\\Conquista.cs",
+              "RelativeToolTip": "FEMEE-BACKEND\\Models\\Entities\\Conquista.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T22:17:41.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Noticia.cs",
+              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Models\\Entities\\Noticia.cs",
+              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Models\\Entities\\Noticia.cs",
+              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Models\\Entities\\Noticia.cs",
+              "RelativeToolTip": "FEMEE-BACKEND\\Models\\Entities\\Noticia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T22:15:24.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TipoUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Models\\Enums\\TipoUsuario.cs",
+              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Models\\Enums\\TipoUsuario.cs",
+              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Models\\Enums\\TipoUsuario.cs",
+              "RelativeToolTip": "FEMEE-BACKEND\\Models\\Enums\\TipoUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T22:03:49.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Program.cs",
+              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Program.cs",
+              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Program.cs",
+              "RelativeToolTip": "FEMEE-BACKEND\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T22:03:46.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Models\\Entities\\Users.cs",
+              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Models\\Entities\\Users.cs",
+              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Models\\Entities\\Users.cs",
+              "RelativeToolTip": "FEMEE-BACKEND\\Models\\Entities\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T21:53:51.682Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+@FEMEE_BACKEND_HostAddress = http://localhost:5197
+
+GET {{FEMEE_BACKEND_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
