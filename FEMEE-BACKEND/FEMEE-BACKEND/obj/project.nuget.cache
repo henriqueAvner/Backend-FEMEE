@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ZNB5Fqdt9fM=",
+  "dgSpecHash": "v/LgYBtJw7g=",
   "success": true,
-  "projectFilePath": "C:\\Users\\avner\\OneDrive\\Área de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\FEMEE-BACKEND.csproj",
+  "projectFilePath": "C:\\Users\\avner\\OneDrive\\Área de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\FEMEE-BACKEND.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\avner\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
     "C:\\Users\\avner\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",

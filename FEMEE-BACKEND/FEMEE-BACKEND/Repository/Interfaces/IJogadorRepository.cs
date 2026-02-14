@@ -4,7 +4,7 @@ using FEMEE_BACKEND.Models.Enums;
 namespace FEMEE_BACKEND.Repository.Interfaces
 {
 
-    public interface IJogadorRepository : IRepository<Jogador>
+    public interface IJogadorRepository : IGenericRepository<Jogador>
     {
         Task<IEnumerable<Jogador>> GetJogadoresByTimeIdAsync(int timeId);
         Task<IEnumerable<Jogador>> GetJogadoresAtivosAsync(int timeId);
@@ -13,7 +13,7 @@ namespace FEMEE_BACKEND.Repository.Interfaces
 
         Task<IEnumerable<Jogador>> GetByFuncaoAsync(FuncaoJogador funcao);
 
-        Task<Jogador> GetWithUserAsync(int jogadorId);
+        Task<Jogador> GetPlayerAsync(int jogadorId);
 
     }
     

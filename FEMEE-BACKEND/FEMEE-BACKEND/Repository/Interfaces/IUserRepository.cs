@@ -7,7 +7,7 @@ namespace FEMEE_BACKEND.Repository.Interfaces
     /// Interface especializada para repositório de usuários.
     /// Estende IRepository com métodos específicos de User.
     /// </summary>
-    public interface IUserRepository : IRepository<User>
+    public interface IUserRepository : IGenericRepository<User>
     {
         /// <summary>
         /// Obtém um usuário pelo email.

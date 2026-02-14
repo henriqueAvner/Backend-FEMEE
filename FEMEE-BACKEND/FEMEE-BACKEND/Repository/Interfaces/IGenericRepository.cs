@@ -6,7 +6,7 @@ namespace FEMEE_BACKEND.Repository.Interfaces
     /// Interface genérica para repositórios.
     /// </summary>
     /// <typeparam name="T">Tipo da entidade.</typeparam>
-    public interface IRepository<T> where T : class
+    public interface IGenericRepository<T> where T : class
     {
         /// <summary>
         /// Busca todas as entidades.

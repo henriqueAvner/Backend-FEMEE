@@ -3,7 +3,7 @@
 namespace FEMEE_BACKEND.Repository.Interfaces
 {
 
-    public interface ITimeRepository : IRepository<Time>
+    public interface ITimeRepository : IGenericRepository<Time>
     {
         Task<Time> GetBySlugAsync(string slug);
         Task<IEnumerable<Time>> GetRankingAsync(int top = 10);

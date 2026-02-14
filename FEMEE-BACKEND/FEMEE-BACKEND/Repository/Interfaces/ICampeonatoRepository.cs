@@ -3,10 +3,9 @@
 namespace FEMEE_BACKEND.Repository.Interfaces
 {
 
-    public interface ICampeonatoRepository : IRepository<Campeonato>
+    public interface ICampeonatoRepository : IGenericRepository<Campeonato>
     {
         Task<IEnumerable<Campeonato>> GetCampeonatosAtivosAsync();
-        Task<IEnumerable<Campeonato>> GetCampeonatosComInscricoesAbertasAsync();
 
         Task<IEnumerable<Campeonato>> GetCampeonatosComTimesAsync();
 

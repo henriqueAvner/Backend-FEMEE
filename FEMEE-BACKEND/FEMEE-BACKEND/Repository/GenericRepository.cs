@@ -8,7 +8,7 @@ namespace FEMEE_BACKEND.Repository
 
     namespace FEMEE.Infrastructure.Data.Repositories
     {
-        public class GenericRepository<T> : IRepository<T> where T : class
+        public class GenericRepository<T> : IGenericRepository<T> where T : class
         {
             private readonly FemeeContext _context;
             private DbSet<T> _dbSet;
