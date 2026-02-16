@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee\\new-backend\\backed-femee\\femee-backend\\femee-backend\\services\\noticiasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\services\\noticiasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee\\new-backend\\backed-femee\\femee-backend\\femee-backend\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee\\new-backend\\backed-femee\\femee-backend\\femee-backend\\services\\timeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\services\\timeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee\\new-backend\\backed-femee\\femee-backend\\femee-backend\\services\\rankingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\services\\rankingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee\\new-backend\\backed-femee\\femee-backend\\femee-backend\\services\\noticiasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\services\\noticiasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee\\new-backend\\backed-femee\\femee-backend\\femee-backend\\services\\jogadorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,6 +25,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee\\new-backend\\backed-femee\\femee-backend\\femee-backend\\services\\inscricoesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\services\\inscricoesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee\\new-backend\\backed-femee\\femee-backend\\femee-backend\\services\\campeonatoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\services\\campeonatoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,19 +43,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "NoticiasService.cs",
-              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\NoticiasService.cs",
-              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Services\\NoticiasService.cs",
-              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\NoticiasService.cs",
-              "RelativeToolTip": "FEMEE-BACKEND\\Services\\NoticiasService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\UserService.cs",
+              "RelativeToolTip": "FEMEE-BACKEND\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-16T16:25:26.363Z",
+              "WhenOpened": "2026-02-16T18:22:05.022Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "TimeService.cs",
+              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\TimeService.cs",
+              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Services\\TimeService.cs",
+              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\TimeService.cs",
+              "RelativeToolTip": "FEMEE-BACKEND\\Services\\TimeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T18:22:04.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "RankingService.cs",
               "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\RankingService.cs",
               "RelativeDocumentMoniker": "FEMEE-BACKEND\\Services\\RankingService.cs",
@@ -51,12 +76,25 @@
               "RelativeToolTip": "FEMEE-BACKEND\\Services\\RankingService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-16T16:24:49.366Z",
+              "WhenOpened": "2026-02-16T18:22:03.153Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
+              "Title": "NoticiasService.cs",
+              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\NoticiasService.cs",
+              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Services\\NoticiasService.cs",
+              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\NoticiasService.cs",
+              "RelativeToolTip": "FEMEE-BACKEND\\Services\\NoticiasService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T18:22:02.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "JogadorService.cs",
               "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\JogadorService.cs",
               "RelativeDocumentMoniker": "FEMEE-BACKEND\\Services\\JogadorService.cs",
@@ -64,12 +102,12 @@
               "RelativeToolTip": "FEMEE-BACKEND\\Services\\JogadorService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-16T16:24:36.741Z",
+              "WhenOpened": "2026-02-16T18:22:01.261Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "InscricoesService.cs",
               "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\InscricoesService.cs",
               "RelativeDocumentMoniker": "FEMEE-BACKEND\\Services\\InscricoesService.cs",
@@ -77,7 +115,20 @@
               "RelativeToolTip": "FEMEE-BACKEND\\Services\\InscricoesService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-16T16:23:57.205Z",
+              "WhenOpened": "2026-02-16T18:22:00.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CampeonatoService.cs",
+              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\CampeonatoService.cs",
+              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Services\\CampeonatoService.cs",
+              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\CampeonatoService.cs",
+              "RelativeToolTip": "FEMEE-BACKEND\\Services\\CampeonatoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T18:21:59.506Z",
               "EditorCaption": ""
             }
           ]

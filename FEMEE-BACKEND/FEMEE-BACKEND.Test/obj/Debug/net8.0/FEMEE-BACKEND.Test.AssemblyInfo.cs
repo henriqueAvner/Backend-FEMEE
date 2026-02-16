@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FEMEE-BACKEND.Test")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3ae6c8f9f29f739f8f7e3d9b2b1857ff721b3af1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7dfc320451dec7a58401114eea4fc2b14e6bfb7f")]
 [assembly: System.Reflection.AssemblyProductAttribute("FEMEE-BACKEND.Test")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FEMEE-BACKEND.Test")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

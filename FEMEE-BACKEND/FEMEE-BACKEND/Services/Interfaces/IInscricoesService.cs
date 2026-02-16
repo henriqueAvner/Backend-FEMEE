@@ -2,7 +2,7 @@
 
 namespace FEMEE_BACKEND.Services.Interfaces
 {
-    public interface IInscricoes
+    public interface IInscricoesService
     {
         Task<IEnumerable<InscricaoCampeonato>> GetInscricoesAsync();
         Task<InscricaoCampeonato> GetInscricaoByIdAsync(int id);

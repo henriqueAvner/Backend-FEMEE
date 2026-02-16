@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{652769A6-9D49-4929-8D5D-196445DFC624}|FEMEE-BACKEND.Test\\FEMEE-BACKEND.Test.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee\\new-backend\\backed-femee\\femee-backend\\femee-backend.test\\femee-backend.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{652769A6-9D49-4929-8D5D-196445DFC624}|FEMEE-BACKEND.Test\\FEMEE-BACKEND.Test.csproj|solutionrelative:femee-backend.test\\femee-backend.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee\\new-backend\\backed-femee\\femee-backend\\femee-backend\\services\\interfaces\\iinscricoesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\services\\interfaces\\iinscricoesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee\\new-backend\\backed-femee\\femee-backend\\femee-backend\\femee-backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\femee-backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee\\new-backend\\backed-femee\\femee-backend\\femee-backend\\services\\inscricoesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\services\\inscricoesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee\\new-backend\\backed-femee\\femee-backend\\femee-backend\\repository\\interfaces\\iinscricaocampeonatorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\repository\\interfaces\\iinscricaocampeonatorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,32 +22,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FEMEE-BACKEND.Test",
-              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND.Test\\FEMEE-BACKEND.Test.csproj",
-              "RelativeDocumentMoniker": "FEMEE-BACKEND.Test\\FEMEE-BACKEND.Test.csproj",
-              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND.Test\\FEMEE-BACKEND.Test.csproj",
-              "RelativeToolTip": "FEMEE-BACKEND.Test\\FEMEE-BACKEND.Test.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-02-16T14:45:54.685Z",
+              "DocumentIndex": 2,
+              "Title": "IInscricaoCampeonatoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\Interfaces\\IInscricaoCampeonatoRepository.cs",
+              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Repository\\Interfaces\\IInscricaoCampeonatoRepository.cs",
+              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\Interfaces\\IInscricaoCampeonatoRepository.cs",
+              "RelativeToolTip": "FEMEE-BACKEND\\Repository\\Interfaces\\IInscricaoCampeonatoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T18:17:15.298Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "FEMEE-BACKEND",
-              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\FEMEE-BACKEND.csproj",
-              "RelativeDocumentMoniker": "FEMEE-BACKEND\\FEMEE-BACKEND.csproj",
-              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\FEMEE-BACKEND.csproj",
-              "RelativeToolTip": "FEMEE-BACKEND\\FEMEE-BACKEND.csproj",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAACQAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-02-16T14:44:28.201Z",
+              "Title": "InscricoesService.cs",
+              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\InscricoesService.cs",
+              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Services\\InscricoesService.cs",
+              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\InscricoesService.cs",
+              "RelativeToolTip": "FEMEE-BACKEND\\Services\\InscricoesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T18:16:42.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IInscricoesService.cs",
+              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\Interfaces\\IInscricoesService.cs",
+              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Services\\Interfaces\\IInscricoesService.cs",
+              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Services\\Interfaces\\IInscricoesService.cs",
+              "RelativeToolTip": "FEMEE-BACKEND\\Services\\Interfaces\\IInscricoesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T18:05:26.432Z",
               "EditorCaption": ""
             }
           ]

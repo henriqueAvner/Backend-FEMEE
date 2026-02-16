@@ -2,10 +2,10 @@
 
 namespace FEMEE_BACKEND.Services.Interfaces
 {
-    public interface IRanking
+    public interface IRankingService
     {
-        //obtem o ranking geral do campeonato
-        Task<IEnumerable<Time>> GetRankingGeralAsync(int campeonatoId);
+        //obtem o ranking geral
+        Task<IEnumerable<Time>> GetRankingGeralAsync();
 
         //obtem o ranking de um campetonato especifico:
         Task<IEnumerable<Time>> GetRankingCampeonatoAsync(int campeonatoId);
