@@ -1,34 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\",
+  "WorkspaceRootPath": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee site\\new-backend\\backed-femee\\femee-backend\\femee-backend\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{652769A6-9D49-4929-8D5D-196445DFC624}|FEMEE-BACKEND.Test\\FEMEE-BACKEND.Test.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee\\new-backend\\backed-femee\\femee-backend\\femee-backend.test\\femee-backend.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{652769A6-9D49-4929-8D5D-196445DFC624}|FEMEE-BACKEND.Test\\FEMEE-BACKEND.Test.csproj|solutionrelative:femee-backend.test\\femee-backend.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee site\\new-backend\\backed-femee\\femee-backend\\femee-backend\\repository\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\repository\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee site\\new-backend\\backed-femee\\femee-backend\\femee-backend\\repository\\interfaces\\itimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\repository\\interfaces\\itimerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee site\\new-backend\\backed-femee\\femee-backend\\femee-backend\\repository\\interfaces\\ijogadorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\repository\\interfaces\\ijogadorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee site\\new-backend\\backed-femee\\femee-backend\\femee-backend\\repository\\interfaces\\icampeonatorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\repository\\interfaces\\icampeonatorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee site\\new-backend\\backed-femee\\femee-backend\\femee-backend\\repository\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\repository\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee site\\new-backend\\backed-femee\\femee-backend\\femee-backend\\repository\\context\\femeecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\repository\\context\\femeecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|c:\\users\\avner\\onedrive\\\u00E1rea de trabalho\\femee\\new-backend\\backed-femee\\femee-backend\\femee-backend\\femee-backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{76AF9902-D94B-4E41-B08C-535562C27CCB}|FEMEE-BACKEND\\FEMEE-BACKEND.csproj|solutionrelative:femee-backend\\femee-backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,97 +18,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "IUserRepository.cs",
-              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\Interfaces\\IUserRepository.cs",
-              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Repository\\Interfaces\\IUserRepository.cs",
-              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\Interfaces\\IUserRepository.cs",
-              "RelativeToolTip": "FEMEE-BACKEND\\Repository\\Interfaces\\IUserRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T23:03:50.598Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ITimeRepository.cs",
-              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\Interfaces\\ITimeRepository.cs",
-              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Repository\\Interfaces\\ITimeRepository.cs",
-              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\Interfaces\\ITimeRepository.cs",
-              "RelativeToolTip": "FEMEE-BACKEND\\Repository\\Interfaces\\ITimeRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T23:02:50.334Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IJogadorRepository.cs",
-              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\Interfaces\\IJogadorRepository.cs",
-              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Repository\\Interfaces\\IJogadorRepository.cs",
-              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\Interfaces\\IJogadorRepository.cs",
-              "RelativeToolTip": "FEMEE-BACKEND\\Repository\\Interfaces\\IJogadorRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T23:02:11.742Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ICampeonatoRepository.cs",
-              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\Interfaces\\ICampeonatoRepository.cs",
-              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Repository\\Interfaces\\ICampeonatoRepository.cs",
-              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\Interfaces\\ICampeonatoRepository.cs",
-              "RelativeToolTip": "FEMEE-BACKEND\\Repository\\Interfaces\\ICampeonatoRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T23:01:31.794Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IRepository.cs",
-              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\Interfaces\\IRepository.cs",
-              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Repository\\Interfaces\\IRepository.cs",
-              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\Interfaces\\IRepository.cs",
-              "RelativeToolTip": "FEMEE-BACKEND\\Repository\\Interfaces\\IRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T23:00:01.213Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "GenericRepository.cs",
-              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\GenericRepository.cs",
-              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Repository\\GenericRepository.cs",
-              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\GenericRepository.cs",
-              "RelativeToolTip": "FEMEE-BACKEND\\Repository\\GenericRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T22:58:58.311Z",
+              "Title": "FEMEE-BACKEND.Test",
+              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND.Test\\FEMEE-BACKEND.Test.csproj",
+              "RelativeDocumentMoniker": "FEMEE-BACKEND.Test\\FEMEE-BACKEND.Test.csproj",
+              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND.Test\\FEMEE-BACKEND.Test.csproj",
+              "RelativeToolTip": "FEMEE-BACKEND.Test\\FEMEE-BACKEND.Test.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-16T14:45:54.685Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "FemeeContext.cs",
-              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\Context\\FemeeContext.cs",
-              "RelativeDocumentMoniker": "FEMEE-BACKEND\\Repository\\Context\\FemeeContext.cs",
-              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE SITE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\Repository\\Context\\FemeeContext.cs",
-              "RelativeToolTip": "FEMEE-BACKEND\\Repository\\Context\\FemeeContext.cs",
-              "ViewState": "AgIAADgAAAAAAAAAAADwv14AAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T22:36:21.839Z",
+              "DocumentIndex": 1,
+              "Title": "FEMEE-BACKEND",
+              "DocumentMoniker": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\FEMEE-BACKEND.csproj",
+              "RelativeDocumentMoniker": "FEMEE-BACKEND\\FEMEE-BACKEND.csproj",
+              "ToolTip": "C:\\Users\\avner\\OneDrive\\\u00C1rea de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\FEMEE-BACKEND.csproj",
+              "RelativeToolTip": "FEMEE-BACKEND\\FEMEE-BACKEND.csproj",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-16T14:44:28.201Z",
               "EditorCaption": ""
             }
           ]

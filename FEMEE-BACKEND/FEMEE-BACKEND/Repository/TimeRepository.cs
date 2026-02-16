@@ -14,40 +14,6 @@ namespace FEMEE_BACKEND.Repository
             _context = context;
         }
 
-        public Task AtualizarDerrotasAsync(int timeId, int pontos = -3)
-        {
-            var result = _context.Times.Where(t => t.Id == timeId).FirstOrDefault();
-            if (result != null)
-            {
-                result.Pontos += pontos;
-                return Task.CompletedTask;
-            }
-            throw new Exception("Time não encontrado");
-
-        }
-
-        public Task AtualizarEmpatesAsync(int timeId, int pontos = +1)
-        {
-            var result = _context.Times.Where(t => t.Id == timeId).FirstOrDefault();
-            if (result != null)
-            {
-                result.Pontos += pontos;
-                return Task.CompletedTask;
-            }
-            throw new Exception("Time não encontrado");
-        }
-
-        public Task AtualizarVitoriasAsync(int timeId, int pontos = 3)
-        {
-            var result = _context.Times.Where(t => t.Id == timeId).FirstOrDefault();
-            if (result != null)
-            {
-                result.Pontos += pontos;
-                return Task.CompletedTask;
-            }
-            throw new Exception("Time não encontrado");
-        }
-
         public Task<Time> GetBySlugAsync(string slug)
         {
             var result = _context.Times.Where(t => t.Slug == slug).FirstOrDefault();
@@ -58,7 +24,7 @@ namespace FEMEE_BACKEND.Repository
             throw new Exception("Time não encontrado");
         }
 
-        public Task<IEnumerable<Time>> GetRankingAsync(int top = 10)
+        public Task<IEnumerable<Time>> GetRankingAsync(int top)
         {
             var resultList = _context.Times.OrderByDescending(t => t.Pontos).ThenByDescending(t => t.Vitorias).Take(top).ToList();
             return Task.FromResult((IEnumerable<Time>)resultList);
