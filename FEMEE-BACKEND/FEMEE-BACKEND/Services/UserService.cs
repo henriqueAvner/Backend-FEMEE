@@ -17,10 +17,22 @@ namespace FEMEE_BACKEND.Services
 
         public async Task<User> CreateUserAsync(User user)
         {
+            if (string.IsNullOrWhiteSpace(user.Nome))
+                throw new System.ArgumentException("Nome é obrigatório");
             if (string.IsNullOrWhiteSpace(user.Email))
                 throw new System.ArgumentException("Email é obrigatório");
+            if (string.IsNullOrWhiteSpace(user.Senha))
+                throw new System.ArgumentException("Senha é obrigatória");
+            if (user.TipoUsuario == null)
+                throw new System.ArgumentException("Tipo de usuário é obrigatório");
+
             if (await _userRepository.EmailExistsAsync(user.Email!))
                 throw new System.InvalidOperationException("Email já cadastrado");
+
+            var allUsers = await _userRepository.GetAllAsync();
+            if (allUsers.Any(u => u.Nome == user.Nome))
+                throw new System.InvalidOperationException("Nome de usuário já cadastrado");
+
             await _userRepository.AddAsync(user);
             return user;
         }
@@ -37,12 +49,29 @@ namespace FEMEE_BACKEND.Services
 
         public async Task<User> UpdateUserAsync(User user)
         {
-            await _userRepository.UpdateAsync(user);
-            return user;
+            var existing = await _userRepository.GetByIdAsync(user.Id);
+            if (existing == null)
+                throw new System.Exception("Usuário não encontrado.");
+
+            // Não permitir update para email já existente
+            var allUsers = await _userRepository.GetAllAsync();
+            if (allUsers.Any(u => u.Id != user.Id && u.Email == user.Email))
+                throw new System.InvalidOperationException("Já existe outro usuário com este email.");
+
+            existing.Nome = user.Nome;
+            existing.Email = user.Email;
+            existing.TipoUsuario = user.TipoUsuario;
+            // Não atualizar senha aqui por segurança (deve ser endpoint próprio)
+            await _userRepository.UpdateAsync(existing);
+            return existing;
         }
 
         public async Task DeleteUserAsync(int id)
         {
+            var user = await _userRepository.GetByIdAsync(id);
+            if (user == null)
+                throw new System.Exception("Usuário não encontrado.");
+            // Aqui poderia validar se o usuário está vinculado a time/jogador/campeonato antes de excluir
             await _userRepository.DeleteAsync(id);
         }
 

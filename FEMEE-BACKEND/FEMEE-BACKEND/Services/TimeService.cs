@@ -73,17 +73,26 @@ namespace FEMEE_BACKEND.Services
         {
             try
             {
-                var findTime = _timeRepository.GetAllAsync().Result.FirstOrDefault(t => t.Nome == time.Nome);
-                if (findTime != null)
-                    throw new Exception("Time já existe.");
+                // Validar campos obrigatórios
+                if (string.IsNullOrWhiteSpace(time.Nome))
+                    throw new Exception("Nome do time é obrigatório.");
+                if (string.IsNullOrWhiteSpace(time.Slug))
+                    throw new Exception("Slug do time é obrigatório.");
+
+                // Não permitir nome ou slug duplicado
+                var allTimes = _timeRepository.GetAllAsync().Result;
+                if (allTimes.Any(t => t.Nome == time.Nome))
+                    throw new Exception("Já existe um time com este nome.");
+                if (allTimes.Any(t => t.Slug == time.Slug))
+                    throw new Exception("Já existe um time com este slug.");
+
                 time.CreatedAt = DateTime.UtcNow;
                 time.UpdatedAt = DateTime.UtcNow;
                 return _timeRepository.AddAsync(time);
             }
             catch (Exception ex)
             {
-                // Logar o erro
-                throw new Exception($"Erro ao criar time: {ex.Message}");
+                throw new Exception($"Erro ao criar time: {ex.Message}", ex);
             }
         }
 
@@ -170,22 +179,54 @@ namespace FEMEE_BACKEND.Services
 
         public Task<Time> UpdateTimeAsync(Time time, int id)
         {
-            throw new NotImplementedException();
+            try
+            {
+                var original = _timeRepository.GetByIdAsync(id).Result;
+                if (original == null)
+                    throw new Exception("Time não encontrado.");
+
+                // Não permitir update para nome/slug já existentes
+                var allTimes = _timeRepository.GetAllAsync().Result;
+                if (allTimes.Any(t => t.Id != id && t.Nome == time.Nome))
+                    throw new Exception("Já existe outro time com este nome.");
+                if (allTimes.Any(t => t.Id != id && t.Slug == time.Slug))
+                    throw new Exception("Já existe outro time com este slug.");
+
+                // Atualizar apenas campos permitidos
+                original.Nome = time.Nome;
+                original.Slug = time.Slug;
+                original.LogoUrl = time.LogoUrl;
+                original.Descricao = time.Descricao;
+                original.UpdatedAt = DateTime.UtcNow;
+                return _timeRepository.UpdateAsync(original).ContinueWith(_ => original);
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Erro ao atualizar time: {ex.Message}", ex);
+            }
         }
 
-        public async void DeleteTimeAsync(int id, Time time)
+        public async Task DeleteTimeAsync(int id, Time time)
         {
             try
             {
                 var timeEntity = await _timeRepository.GetByIdAsync(id);
                 if (timeEntity == null)
                     throw new Exception("Time não encontrado.");
+
+                // Não permitir exclusão se houver jogadores ativos
+                if (timeEntity.Jogadores != null && timeEntity.Jogadores.Any(j => j.Status == FEMEE_BACKEND.Models.Enums.StatusJogador.Ativo))
+                    throw new Exception("Não é permitido excluir times com jogadores ativos.");
+
+                // Não permitir exclusão se houver inscrições em campeonatos
+                if (timeEntity.InscricoesCampeonatos != null && timeEntity.InscricoesCampeonatos.Any())
+                    throw new Exception("Não é permitido excluir times inscritos em campeonatos.");
+
                 await _timeRepository.DeleteAsync(id);
             }
             catch (Exception ex)
             {
-                // Logar o erro
-                throw new Exception($"Erro ao deletar time: {ex.Message}");
+                throw new Exception($"Erro ao deletar time: {ex.Message}", ex);
             }
         }
     }

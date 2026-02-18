@@ -6,7 +6,7 @@ using System.Linq.Expressions;
 
 namespace FEMEE_BACKEND.Repository
 {
-    public class NoticiaRepository : IGenericRepository<Noticia>
+    public class NoticiaRepository : INoticiaRepository
     {
         private readonly FemeeContext _context; 
         public NoticiaRepository(FemeeContext context)

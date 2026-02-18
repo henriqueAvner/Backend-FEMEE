@@ -15,7 +15,10 @@ namespace FEMEE_BACKEND.Services
         {
             try
             {
-                var ranking = _timeService.GetAllTimesAsync().Result
+                var times = _timeService.GetAllTimesAsync().Result;
+                if (times == null || !times.Any())
+                    throw new Exception("Nenhum time encontrado para ranking.");
+                var ranking = times
                     .OrderByDescending(t => t.Pontos)
                     .ThenByDescending(t => t.Vitorias)
                     .ToList();
@@ -27,16 +30,18 @@ namespace FEMEE_BACKEND.Services
             }
             catch (Exception ex)
             {
-                throw new Exception("Erro ao obter o ranking geral.", ex);
+                throw new Exception($"Erro ao obter ranking geral: {ex.Message}", ex);
             }
-            
         }
 
         public Task<IEnumerable<Time>> GetRankingCampeonatoAsync(int campeonatoId)
         {
             try
             {
-                var ranking = _timeService.GetTimesByCampeonatoIdAsync(campeonatoId).Result
+                var times = _timeService.GetTimesByCampeonatoIdAsync(campeonatoId).Result;
+                if (times == null || !times.Any())
+                    throw new Exception("Nenhum time encontrado para este campeonato.");
+                var ranking = times
                     .OrderByDescending(t => t.Pontos)
                     .ThenByDescending(t => t.Vitorias)
                     .ToList();
@@ -48,7 +53,7 @@ namespace FEMEE_BACKEND.Services
             }
             catch (Exception ex)
             {
-                throw new Exception("Erro ao obter o ranking geral.", ex);
+                throw new Exception($"Erro ao obter ranking do campeonato: {ex.Message}", ex);
             }
         }
     }

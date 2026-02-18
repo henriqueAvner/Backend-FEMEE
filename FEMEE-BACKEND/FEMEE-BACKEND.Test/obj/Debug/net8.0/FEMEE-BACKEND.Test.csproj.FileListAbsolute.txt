@@ -141,3 +141,5 @@ C:\Users\avner\OneDrive\Área de Trabalho\FEMEE\new-Backend\Backed-FEMEE\FEMEE-B
 C:\Users\avner\OneDrive\Área de Trabalho\FEMEE\new-Backend\Backed-FEMEE\FEMEE-BACKEND\FEMEE-BACKEND.Test\obj\Debug\net8.0\FEMEE-BACKEND.Test.pdb
 C:\Users\avner\OneDrive\Área de Trabalho\FEMEE\new-Backend\Backed-FEMEE\FEMEE-BACKEND\FEMEE-BACKEND.Test\obj\Debug\net8.0\FEMEE-BACKEND.Test.genruntimeconfig.cache
 C:\Users\avner\OneDrive\Área de Trabalho\FEMEE\new-Backend\Backed-FEMEE\FEMEE-BACKEND\FEMEE-BACKEND.Test\obj\Debug\net8.0\ref\FEMEE-BACKEND.Test.dll
+C:\Users\avner\OneDrive\Área de Trabalho\FEMEE\new-Backend\Backed-FEMEE\FEMEE-BACKEND\FEMEE-BACKEND.Test\bin\Debug\net8.0\Castle.Core.dll
+C:\Users\avner\OneDrive\Área de Trabalho\FEMEE\new-Backend\Backed-FEMEE\FEMEE-BACKEND\FEMEE-BACKEND.Test\bin\Debug\net8.0\Moq.dll

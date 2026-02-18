@@ -18,15 +18,31 @@ namespace FEMEE_BACKEND.Services
         {
             try
             {
+                // Não permitir datas inválidas
+                if (campeonato.DataInicio < DateTime.UtcNow)
+                    throw new Exception("A data de início deve ser futura.");
+                if (campeonato.DataFim <= campeonato.DataInicio)
+                    throw new Exception("A data de fim deve ser após a data de início.");
+                if (campeonato.DataLimiteInscricao > campeonato.DataInicio)
+                    throw new Exception("A data limite de inscrição deve ser antes da data de início.");
+
+                // Não permitir campeonatos duplicados pelo título
                 var findAlreadyExists = _campeonatoRepository.FindAsync(c => c.Titulo == campeonato.Titulo).Result.FirstOrDefault();
                 if (findAlreadyExists != null)
-                    throw new Exception("Campeonato já existe.");
+                    throw new Exception("Já existe um campeonato com este título.");
+
+                // Não permitir número de vagas menor que 2
+                if (campeonato.NumeroVagas < 2)
+                    throw new Exception("O campeonato deve ter pelo menos 2 vagas.");
+
+                campeonato.Status = StatusCampeonato.Open;
+                campeonato.CreatedAt = DateTime.UtcNow;
+                campeonato.UpdatedAt = DateTime.UtcNow;
                 return _campeonatoRepository.AddAsync(campeonato);
             }
             catch (Exception ex)
             {
- 
-                throw new Exception("Ocorreu um erro ao adicionar o campeonato.", ex);
+                throw new Exception($"Erro ao adicionar campeonato: {ex.Message}", ex);
             }
         }
 
@@ -38,7 +54,7 @@ namespace FEMEE_BACKEND.Services
             }
             catch (Exception ex)
             {
-                throw new Exception("Ocorreu um erro ao obter os campeonatos.", ex);
+                throw new Exception($"Erro ao obter campeonatos: {ex.Message}", ex);
             }
         }
 
@@ -46,11 +62,14 @@ namespace FEMEE_BACKEND.Services
         {
             try
             {
-                return _campeonatoRepository.GetByIdAsync(id);
+                var campeonato = _campeonatoRepository.GetByIdAsync(id).Result;
+                if (campeonato == null)
+                    throw new Exception("Campeonato não encontrado.");
+                return Task.FromResult(campeonato);
             }
             catch (Exception ex)
             {
-                throw new Exception("Ocorreu um erro ao obter o campeonato.", ex);
+                throw new Exception($"Erro ao obter campeonato: {ex.Message}", ex);
             }
         }
 
@@ -62,7 +81,7 @@ namespace FEMEE_BACKEND.Services
             }
             catch (Exception ex)
             {
-                throw new Exception("Ocorreu um erro ao obter os campeonatos ativos.", ex);
+                throw new Exception($"Erro ao obter campeonatos ativos: {ex.Message}", ex);
             }
         }
 
@@ -74,7 +93,7 @@ namespace FEMEE_BACKEND.Services
             }
             catch (Exception ex)
             {
-                throw new Exception("Ocorreu um erro ao obter os campeonatos por jogo.", ex);
+                throw new Exception($"Erro ao obter campeonatos por jogo: {ex.Message}", ex);
             }
         }
 
@@ -86,7 +105,7 @@ namespace FEMEE_BACKEND.Services
             }
             catch (Exception ex)
             {
-                throw new Exception("Ocorreu um erro ao obter os campeonatos com partidas.", ex);
+                throw new Exception($"Erro ao obter campeonatos com partidas: {ex.Message}", ex);
             }
         }
 
@@ -98,7 +117,7 @@ namespace FEMEE_BACKEND.Services
             }
             catch (Exception ex)
             {
-                throw new Exception("Ocorreu um erro ao obter os campeonatos com times.", ex);
+                throw new Exception($"Erro ao obter campeonatos com times: {ex.Message}", ex);
             }
         }
 
@@ -110,7 +129,7 @@ namespace FEMEE_BACKEND.Services
             }
             catch (Exception ex)
             {
-                throw new Exception("Ocorreu um erro ao verificar a inscrição do time no campeonato.", ex);
+                throw new Exception($"Erro ao verificar inscrição do time: {ex.Message}", ex);
             }
         }
 
@@ -118,14 +137,17 @@ namespace FEMEE_BACKEND.Services
         {
             try
             {
-                var findAlreadyExists = _campeonatoRepository.GetByIdAsync(id).Result;
-                if (findAlreadyExists == null)
+                var campeonato = _campeonatoRepository.GetByIdAsync(id).Result;
+                if (campeonato == null)
                     throw new Exception("Campeonato não encontrado.");
+                // Não permitir exclusão se já iniciado ou finalizado
+                if (campeonato.Status == StatusCampeonato.InProgress || campeonato.Status == StatusCampeonato.Closed)
+                    throw new Exception("Não é permitido excluir campeonatos em andamento ou finalizados.");
                 return _campeonatoRepository.DeleteAsync(id);
             }
             catch (Exception ex)
             {
-                throw new Exception("Ocorreu um erro ao remover o campeonato.", ex);
+                throw new Exception($"Erro ao remover campeonato: {ex.Message}", ex);
             }
         }
 
@@ -133,11 +155,28 @@ namespace FEMEE_BACKEND.Services
         {
             try
             {
+                var original = _campeonatoRepository.GetByIdAsync(campeonato.Id).Result;
+                if (original == null)
+                    throw new Exception("Campeonato não encontrado.");
+                // Não permitir edição se já finalizado
+                if (original.Status == StatusCampeonato.Closed)
+                    throw new Exception("Não é permitido editar campeonatos finalizados.");
+                // Não permitir alteração de datas para o passado
+                if (campeonato.DataInicio < DateTime.UtcNow)
+                    throw new Exception("A data de início deve ser futura.");
+                if (campeonato.DataFim <= campeonato.DataInicio)
+                    throw new Exception("A data de fim deve ser após a data de início.");
+                if (campeonato.DataLimiteInscricao > campeonato.DataInicio)
+                    throw new Exception("A data limite de inscrição deve ser antes da data de início.");
+                // Não permitir redução de vagas abaixo do número de inscritos
+                if (campeonato.NumeroVagas < original.NumeroInscritos)
+                    throw new Exception("O número de vagas não pode ser menor que o número de inscritos.");
+                campeonato.UpdatedAt = DateTime.UtcNow;
                 return _campeonatoRepository.UpdateAsync(campeonato);
             }
             catch (Exception ex)
             {
-                throw new Exception("Ocorreu um erro ao atualizar o campeonato.", ex);
+                throw new Exception($"Erro ao atualizar campeonato: {ex.Message}", ex);
             }
         }
     }
