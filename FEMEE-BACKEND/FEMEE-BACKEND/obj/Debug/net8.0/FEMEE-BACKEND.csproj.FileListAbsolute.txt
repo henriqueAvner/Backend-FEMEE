@@ -130,3 +130,5 @@ C:\Users\avner\OneDrive\Área de Trabalho\FEMEE\new-Backend\Backed-FEMEE\FEMEE-B
 C:\Users\avner\OneDrive\Área de Trabalho\FEMEE\new-Backend\Backed-FEMEE\FEMEE-BACKEND\FEMEE-BACKEND\obj\Debug\net8.0\FEMEE-BACKEND.pdb
 C:\Users\avner\OneDrive\Área de Trabalho\FEMEE\new-Backend\Backed-FEMEE\FEMEE-BACKEND\FEMEE-BACKEND\obj\Debug\net8.0\FEMEE-BACKEND.genruntimeconfig.cache
 C:\Users\avner\OneDrive\Área de Trabalho\FEMEE\new-Backend\Backed-FEMEE\FEMEE-BACKEND\FEMEE-BACKEND\obj\Debug\net8.0\ref\FEMEE-BACKEND.dll
+C:\Users\avner\OneDrive\Área de Trabalho\FEMEE\new-Backend\Backed-FEMEE\FEMEE-BACKEND\FEMEE-BACKEND\bin\Debug\net8.0\BCrypt.Net-Next.dll
+C:\Users\avner\OneDrive\Área de Trabalho\FEMEE\new-Backend\Backed-FEMEE\FEMEE-BACKEND\FEMEE-BACKEND\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

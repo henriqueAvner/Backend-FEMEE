@@ -23,7 +23,7 @@ namespace FEMEE_BACKEND.Services
                 throw new System.ArgumentException("Email é obrigatório");
             if (string.IsNullOrWhiteSpace(user.Senha))
                 throw new System.ArgumentException("Senha é obrigatória");
-            if (user.TipoUsuario == null)
+            if (user?.TipoUsuario == null)
                 throw new System.ArgumentException("Tipo de usuário é obrigatório");
 
             if (await _userRepository.EmailExistsAsync(user.Email!))

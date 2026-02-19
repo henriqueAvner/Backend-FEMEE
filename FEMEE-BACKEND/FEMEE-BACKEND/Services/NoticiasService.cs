@@ -102,19 +102,19 @@ namespace FEMEE_BACKEND.Services
             }
         }
 
-        public async Task<Noticia> UpdateNoticiaAsync(int id, Noticia noticia)
+        public async Task<Noticia> UpdateNoticiaAsync(Noticia noticia)
         {
             try
             {
-                var findNoticia = await _noticiaRepository.GetByIdAsync(id);
+                var findNoticia = await _noticiaRepository.GetByIdAsync(noticia.Id);
                 if (findNoticia == null)
                     throw new Exception("Notícia não encontrada.");
 
                 // Não permitir slug ou título duplicado (exceto a própria)
                 var allNoticias = await _noticiaRepository.GetAllAsync();
-                if (allNoticias.Any(n => n.Id != id && n.Slug == noticia.Slug))
+                if (allNoticias.Any(n => n.Id != noticia.Id && n.Slug == noticia.Slug))
                     throw new Exception("Já existe outra notícia com este slug.");
-                if (allNoticias.Any(n => n.Id != id && n.Titulo == noticia.Titulo))
+                if (allNoticias.Any(n => n.Id != noticia.Id && n.Titulo == noticia.Titulo))
                     throw new Exception("Já existe outra notícia com este título.");
 
                 // Atualizar apenas campos permitidos

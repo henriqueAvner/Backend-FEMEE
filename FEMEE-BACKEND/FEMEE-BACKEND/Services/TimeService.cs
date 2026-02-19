@@ -206,7 +206,7 @@ namespace FEMEE_BACKEND.Services
             }
         }
 
-        public async Task DeleteTimeAsync(int id, Time time)
+        public async Task DeleteTimeAsync(int id)
         {
             try
             {

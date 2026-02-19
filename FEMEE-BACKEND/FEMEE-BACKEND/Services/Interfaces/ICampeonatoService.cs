@@ -1,4 +1,5 @@
 ﻿using FEMEE_BACKEND.Models.Entities;
+using FEMEE_BACKEND.Models.Enums;
 
 namespace FEMEE_BACKEND.Services.Interfaces
 {
@@ -10,6 +11,7 @@ namespace FEMEE_BACKEND.Services.Interfaces
         Task UpdateAsync(Campeonato campeonato);
         Task RemoveAsync(int id);
 
+        Task<IEnumerable<Campeonato>> GetByStatusAsync(StatusCampeonato status);
         Task<IEnumerable<Campeonato>> GetCampeonatosAtivosAsync();
         Task<IEnumerable<Campeonato>> GetCampeonatosComTimesAsync();
         Task<IEnumerable<Campeonato>> GetCampeonatosByJogoAsync(int jogoId);

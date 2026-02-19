@@ -10,7 +10,7 @@ namespace FEMEE_BACKEND.Services.Interfaces
         Task<Time?> GetTimeByIdAsync(int id);
         Task<IEnumerable<Time>> GetAllTimesAsync();
         Task<Time> UpdateTimeAsync(Time time, int id);
-        Task DeleteTimeAsync(int id, Time time);
+        Task DeleteTimeAsync(int id);
 
         Task<Time> GetBySlugAsync(string slug);
         Task<IEnumerable<Time>> GetRankingAsync(int top = 10);

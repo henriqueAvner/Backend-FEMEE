@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "1LGCwNqy6+0=",
+  "dgSpecHash": "J2vFy8VLu8I=",
   "success": true,
   "projectFilePath": "C:\\Users\\avner\\OneDrive\\Área de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND.Test\\FEMEE-BACKEND.Test.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\avner\\.nuget\\packages\\bcrypt.net-next\\4.1.0\\bcrypt.net-next.4.1.0.nupkg.sha512",
     "C:\\Users\\avner\\.nuget\\packages\\castle.core\\5.1.1\\castle.core.5.1.1.nupkg.sha512",
     "C:\\Users\\avner\\.nuget\\packages\\coverlet.collector\\6.0.4\\coverlet.collector.6.0.4.nupkg.sha512",
     "C:\\Users\\avner\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",

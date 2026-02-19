@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "v/LgYBtJw7g=",
+  "dgSpecHash": "PFIywCEr01E=",
   "success": true,
   "projectFilePath": "C:\\Users\\avner\\OneDrive\\Área de Trabalho\\FEMEE\\new-Backend\\Backed-FEMEE\\FEMEE-BACKEND\\FEMEE-BACKEND\\FEMEE-BACKEND.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\avner\\.nuget\\packages\\bcrypt.net-next\\4.1.0\\bcrypt.net-next.4.1.0.nupkg.sha512",
     "C:\\Users\\avner\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
     "C:\\Users\\avner\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\avner\\.nuget\\packages\\microsoft.aspnetcore.authentication\\2.3.9\\microsoft.aspnetcore.authentication.2.3.9.nupkg.sha512",

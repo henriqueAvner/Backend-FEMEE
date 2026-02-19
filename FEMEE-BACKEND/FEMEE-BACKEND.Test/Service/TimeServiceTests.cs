@@ -97,7 +97,7 @@ namespace FEMEE_BACKEND.Test.Service
             repoMock.Setup(r => r.GetByIdAsync(1)).ReturnsAsync(new Time { Id = 1, Jogadores = new List<Jogador>(), InscricoesCampeonatos = new List<InscricaoCampeonato>() });
             repoMock.Setup(r => r.DeleteAsync(1)).Returns(Task.CompletedTask);
             var service = new TimeService(repoMock.Object);
-            await service.DeleteTimeAsync(1, new Time());
+            await service.DeleteTimeAsync(1);
             repoMock.Verify(r => r.DeleteAsync(1), Times.Once);
         }
 
@@ -108,7 +108,7 @@ namespace FEMEE_BACKEND.Test.Service
             var jogadores = new List<Jogador> { new Jogador { Status = FEMEE_BACKEND.Models.Enums.StatusJogador.Ativo } };
             repoMock.Setup(r => r.GetByIdAsync(1)).ReturnsAsync(new Time { Id = 1, Jogadores = jogadores, InscricoesCampeonatos = new List<InscricaoCampeonato>() });
             var service = new TimeService(repoMock.Object);
-            await Assert.ThrowsAsync<Exception>(() => service.DeleteTimeAsync(1, new Time()));
+            await Assert.ThrowsAsync<Exception>(() => service.DeleteTimeAsync(1));
         }
     }
 }

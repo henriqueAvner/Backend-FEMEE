@@ -101,7 +101,7 @@ namespace FEMEE_BACKEND.Test.Service
             repoMock.Setup(r => r.UpdateAsync(It.IsAny<Noticia>())).Returns(Task.CompletedTask);
             var service = new NoticiasService(repoMock.Object);
             var noticia = new Noticia { Titulo = "Novo", Slug = "novo", Conteudo = "conteudo" };
-            var result = await service.UpdateNoticiaAsync(1, noticia);
+            var result = await service.UpdateNoticiaAsync(noticia);
             Assert.Equal("Novo", result.Titulo);
         }
 
@@ -116,7 +116,7 @@ namespace FEMEE_BACKEND.Test.Service
             });
             var service = new NoticiasService(repoMock.Object);
             var noticia = new Noticia { Titulo = "Novo", Slug = "novo", Conteudo = "conteudo" };
-            await Assert.ThrowsAsync<Exception>(() => service.UpdateNoticiaAsync(1, noticia));
+            await Assert.ThrowsAsync<Exception>(() => service.UpdateNoticiaAsync(noticia));
         }
     }
 }

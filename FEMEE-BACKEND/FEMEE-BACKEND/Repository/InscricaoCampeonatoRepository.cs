@@ -34,7 +34,7 @@ namespace FEMEE_BACKEND.Repository
         public Task<InscricaoCampeonato> GetInscricaoByIdAsync(int id)
         {
             var findInscricao = _context.InscricoesCampeonato.Find(id);
-            return Task.FromResult(findInscricao);
+            return Task.FromResult(findInscricao)!;
         }
 
         public Task<IEnumerable<InscricaoCampeonato>> GetInscricoesAsync()

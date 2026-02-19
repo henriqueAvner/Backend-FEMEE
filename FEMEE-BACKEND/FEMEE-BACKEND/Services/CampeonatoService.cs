@@ -73,6 +73,18 @@ namespace FEMEE_BACKEND.Services
             }
         }
 
+        public Task<IEnumerable<Campeonato>> GetByStatusAsync(StatusCampeonato status)
+        {
+            try
+            {
+                return _campeonatoRepository.FindAsync(c => c.Status == status);
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Erro ao obter campeonatos por status {status}: {ex.Message}", ex);
+            }
+        }
+
         public Task<IEnumerable<Campeonato>> GetCampeonatosAtivosAsync()
         {
             try
